@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 120" width="100%" height="100%">
+  <!-- Icon Portion -->
+  <g transform="translate(10, 15) scale(0.9)">
+    <polygon points="50,15 85,35 50,55 15,35" fill="#FF5A00" />
+    <polygon points="15,35 50,55 50,95 15,75" fill="#EAEAEA" />
+    <polygon points="85,35 50,55 50,95 85,75" fill="#0B0C10" />
+    <polyline points="50,25 75,39 50,55" fill="none" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="2" />
+  </g>
+
+  <!-- Text Portion -->
+  <!-- "INSTITUTE OF" -->
+  <text x="120" y="55" font-family="'Inter', sans-serif" font-weight="600" font-size="24" fill="#8E9BAE" letter-spacing="4">INSTITUTE OF</text>
+  
+  <!-- "DIGITAL RISK" -->
+  <text x="118" y="92" font-family="'Outfit', sans-serif" font-weight="800" font-size="42" fill="#0B0C10" letter-spacing="1">DIGITAL RISK</text>
+  
+  <!-- Accent Dot -->
+  <circle cx="410" cy="85" r="5" fill="#FF5A00" />
+</svg>
